@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Sound Recorder</string>
+    <string name="label_direction">Direction:</string>
+    <string name="label_duration">Duration:</string>
+    <string name="duration_2_sec">2 seconds</string>
+    <string name="duration_3_sec">3 seconds</string>
+    <string name="button_start_recording">Start Recording</string>
+    <string name="button_stop_recording">Stop Recording</string>
+    <string name="status_idle">Press Start to Record</string>
+    <string name="status_recording">Recording...</string>
+    <string name="status_saving">Saving...</string>
+    <string name="status_saved">File saved: %1$s</string>
+    <string name="status_error">Error: %1$s</string>
+    <string name="button_share">Share Selected</string>
+
+    <string-array name="directions_array">
+        <item>0deg</item>
+        <item>30deg</item>
+        <item>45deg</item>
+        <item>60deg</item>
+        <item>90deg</item>
+        <item>120deg</item>
+        <item>135deg</item>
+        <item>150deg</item>
+        <item>180deg</item>
+        <item>210deg</item>
+        <item>225deg</item>
+        <item>240deg</item>
+        <item>270deg</item>
+        <item>300deg</item>
+        <item>315deg</item>
+        <item>330deg</item>
+    </string-array>
+
+    <string name="label_distance">Distance (in ft.):</string>
+    <string-array name="distance_array">
+        <item>1 ft</item>
+        <item>2 ft</item>
+        <item>3 ft</item>
+        <item>4 ft</item>
+        <item>5 ft</item>
+        <item>6 ft</item>
+        <item>7 ft</item>
+        <item>8 ft</item>
+        <item>9 ft</item>
+        <item>10 ft</item>
+    </string-array>
+
+    <string name="label_buffer_time">Buffer time:</string>
+    <string-array name="buffer_time_array">
+        <item>0 Seconds</item>
+        <item>3 Seconds</item>
+        <item>5 Seconds</item>
+        <item>10 Seconds</item>
+    </string-array>
+</resources>
